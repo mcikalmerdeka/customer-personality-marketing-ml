@@ -1,8 +1,15 @@
+altair
+category-encoders
+ipykernel
+joblib
 matplotlib
 numpy
 pandas
-scikit_learn
+scikit-learn
 scipy
 seaborn
-yellowbrick
+statsmodels
 streamlit
+tqdm
+xgboost
+yellowbrick
